@@ -1,9 +1,14 @@
 {
- "version": "1.7.8",
- "date": "2026-11-20",
- "apk": "https://github.com/SideYu0101/lwsj-news/releases/download/v1.7.8/lwsj-1.7.8.apk",
- "notes": [
-  "更新了铃兰夫人家族图鉴"
- ],
- "size": 32975527
+    "version":  "1.8.0",
+    "code":  55,
+    "date":  "2027-01-01",
+    "size":  38808142,
+    "apk":  "https://github.com/SideYu0101/lwsj-news/releases/download/v1.8.0/lwsj-1.8.0.apk",
+    "notes":  [
+                  "新增 S6「共绘祈愿」图鉴：67 只新精灵、105 个新形态（含首领/差异/活动形态）",
+                  "新增 58 个招式、39 个特性；招式图标与描述补齐",
+                  "补齐 66 只新精灵的进化链（等级/条件/首领分支）",
+                  "技能池按最新图鉴学习表更新：老精灵 323 个形态补上 S6 新招式",
+                  "补全新精灵立绘与异色立绘 154 张"
+              ]
 }
